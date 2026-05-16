@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gymify SaaS - Empower Your Gym & Trainers</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --dark-bg: #121212;
+            --card-bg: #1e1e1e;
+            --accent-color: #ff4500; /* Athletic Orange/Red */
+            --text-muted: #a0a0a0;
+        }
+        body {
+            background-color: var(--dark-bg);
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .navbar {
+            background-color: rgba(18, 18, 18, 0.95);
+            border-bottom: 1px solid #2a2a2a;
+        }
+        .navbar-brand, .nav-link {
+            color: #fff !important;
+        }
+        .nav-link:hover {
+            color: var(--accent-color) !important;
+        }
+        .btn-accent {
+            background-color: var(--accent-color);
+            color: white;
+            font-weight: 600;
+            border: none;
+        }
+        .btn-accent:hover {
+            background-color: #e03d00;
+            color: white;
+        }
+        .btn-outline-accent {
+            border: 2px solid var(--accent-color);
+            color: #fff;
+            font-weight: 600;
+        }
+        .btn-outline-accent:hover {
+            background-color: var(--accent-color);
+            color: #fff;
+        }
+        .hero-section {
+            padding: 100px 0 60px 0;
+            background: linear-gradient(180deg, rgba(255, 69, 0, 0.1) 0%, rgba(12, 12, 12, 0) 100%);
+        }
+        .feature-card, .pricing-card {
+            background-color: var(--card-bg);
+            border: 1px solid #2a2a2a;
+            border-radius: 12px;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .feature-card:hover, .pricing-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+        }
+        .icon-box {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+        }
+        .price-tag {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #fff;
+        }
+        .price-tag span {
+            font-size: 1rem;
+            color: var(--text-muted);
+        }
+        footer {
+            background-color: #0a0a0a;
+            border-top: 1px solid #2a2a2a;
+        }
+        .pricing-card {
+            color: #FFF !important;
+        }
+        .fw-bold {
+        color: #FFF;
+        }
+        .navbar-collapse-toggler {
+                display: none;
+            }
+        @media (300px <= width <= 800px) {
+            .navbar-collapse-toggler {
+                display: block;
+            }
+}
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#"><i class="fa-solid fa-dumbbell me-2 text-danger"></i>GYMFIT <span class="text-danger">SaaS</span></a>
+            <button class="navbar-collapse-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" style="background-color: transparent;border: none;">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pricing">Pricing Packages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#trainers">Trainer Portal</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn btn-accent px-4" href="#contact">Get Started</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section text-center text-lg-start">
+        <div class="container">
+            <div class="row align-items-center min-vh-75 pt-5">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-3">The Ultimate Management Platform for <span style="color: var(--accent-color);">Ethiopian Gyms</span></h1>
+                    <p class="lead text-secondary mb-4">Run your daily/monthly member subscriptions, empower your trainers to sell custom sessions, and auto-split revenue seamlessly using local payment gateways.</p>
+                    <div class="d-flex gap-3 justify-content-center justify-content-lg-start">
+                        <a href="#pricing" class="btn btn-accent btn-lg px-4">View Packages</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center mt-5 mt-lg-0">
+                    <i class="fa-solid fa-laptop-code display-1 text-secondary opacity-50" style="font-size: 15rem;"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- App Features Section -->
+    <section id="features" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Powerful Features Built For Growth</h2>
+                <p class="text-secondary">Everything you need to digitalize your gym ecosystem</p>
+            </div>
+            <div class="row g-4">
+                <!-- Feature 1 -->
+                <div class="col-md-4">
+                    <div class="card feature-card p-4 h-100">
+                        <div class="icon-box"><i class="fa-solid fa-users"></i></div>
+                        <h4 class="fw-bold">Flexible Subscriptions</h4>
+                        <p class="text-secondary">Let members choose between affordable <b>Daily Passes</b> or robust <b>Monthly Memberships</b> directly through the app.</p>
+                    </div>
+                </div>
+                <!-- Feature 2 -->
+                <div class="col-md-4">
+                    <div class="card feature-card p-4 h-100">
+                        <div class="icon-box"><i class="fa-solid fa-video"></i></div>
+                        <h4 class="fw-bold">Trainer Portal</h4>
+                        <p class="text-secondary">Trainers can upload high-quality instructional training videos and schedule interactive <b>Google Meet</b> live sessions for their exclusive subscribers.</p>
+                    </div>
+                </div>
+                <!-- Feature 3 -->
+                <div class="col-md-4">
+                    <div class="card feature-card p-4 h-100">
+                        <div class="icon-box"><i class="fa-solid fa-money-bill-transfer"></i></div>
+                        <h4 class="fw-bold">50/50 Automated Split</h4>
+                        <p class="text-secondary">When clients subscribe to custom trainer sessions, revenue is cleanly split **50% to the trainer** and **50% to the gym** automatically.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Packages Section -->
+    <section id="pricing" class="py-5 bg-black">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Simple, Flexible Gym Packages</h2>
+                <p class="text-secondary">Choose the tier that fits your facility's scale. Seamless local ETB integration.</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <!-- Tier 1 -->
+                <div class="col-md-4">
+                    <div class="card pricing-card p-4 h-100 text-center">
+                        <h3 class="fw-bold my-2">Starter Gym</h3>
+                        <p class="text-secondary">Perfect for local fitness studios</p>
+                        <div class="price-tag my-3">3,500 <span class="text-white">ETB</span><span> /mo</span></div>
+                        <hr class="border-secondary">
+                        <ul class="list-unstyled text-start my-4 text-secondary">
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Up to 3 trainers</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Daily & Monthly Member passes</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Daily subscriber 20 per day and monthly 100 active subscribers</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Trainer Application Portal</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Core Trainer custom sessions</li>
+                            <li class="mb-2"><i class="fa-solid fa-xmark text-danger me-2"></i> Dedicated Account Support</li>
+                        </ul>
+                        <button class="btn btn-outline-accent w-100 mt-auto">Choose Plan</button>
+                    </div>
+                </div>
+                <!-- Tier 2 (Popular) -->
+                <div class="col-md-4">
+                    <div class="card pricing-card p-4 h-100 text-center border-danger" style="position: relative;">
+                        <span class="badge bg-danger position-absolute top-0 start-50 translate-middle text-uppercase px-3 py-2">Most Popular</span>
+                        <h3 class="fw-bold my-2 mt-3">Pro Gym</h3>
+                        <p class="text-secondary">Great for established commercial fitness centers</p>
+                        <div class="price-tag my-3">6,200 <span class="text-white">ETB</span><span> /mo</span></div>
+                        <hr class="border-secondary">
+                        <ul class="list-unstyled text-start my-4 text-secondary">
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Daily subscriber unlimited and monthly 500 active subscribers</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>Up to 20 trainers </li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Everything in Starter</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i><b>Google Meet Integration</b>  for trainers</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Advanced Video Sharing Module</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Automated 50/50 Payment Payouts</li>
+                        </ul>
+                        <button class="btn btn-accent w-100 mt-auto">Choose Plan</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainer Onboarding Section -->
+    <section id="trainers" class="py-5">
+        <div class="container">
+            <div class="row align-items-center bg-dark p-5 rounded-4 border border-secondary">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-3">Are You an Independent Fitness Trainer?</h2>
+                    <p class="text-secondary">Apply to join our elite gym networks. Build custom multi-week courses, upload video tutorials, stream via Google Meet, and bring your clients to earn a <b>guaranteed 50% payout split</b> on all your custom session subscriptions.</p>
+                    <div class="d-flex align-items-center gap-3 mt-4">
+                        <div><i class="fa-solid fa-circle-check text-danger fs-5"></i> Monetize Content</div>
+                        <div><i class="fa-solid fa-circle-check text-danger fs-5"></i> Set Your Own Rates</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 text-center text-secondary">
+        <div class="container">
+            <p class="mb-2">&copy; 2026 GymFit SaaS. Powered by local Ethiopian payment systems (Chapa/Telebirr ready).</p>
+            <small>Built for premium gyms, local athletic clubs, and professional trainers.</small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
